@@ -55,7 +55,6 @@
     "react-tag-autocomplete": "^5.11.1",
     "react-treebeard": "^3.2.4",
     "react-trello": "^2.2.3",
-    "sass": "^1.94.2",
     "sweetalert2-react": "^0.8.3"
   },
   "scripts": {
@@ -78,5 +77,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "sass": "^1.26.11"
   }
 }
